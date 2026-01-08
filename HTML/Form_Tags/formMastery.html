@@ -1,0 +1,215 @@
+
+<!---------formTag ----------------->
+
+
+<!----input:text----<input type="text"
+------input:submit-----------<input type="submit" value="Submit">
+-------value="Submit"-->
+
+
+<!----------------labelTag---->
+
+<!---inputTag-----------------selfclosing Tag
+--------Attribute-------
+--------type="text"------<input type="text" name="" id="" placeholder="LastName"required>
+--------placeholder=""------>
+
+<!--required-->
+
+<!--textarea --
+--maxlength="10"--
+--minlength="10"-->
+
+<!---fileupload----------------
+------------input:file---- <input type="file" name="" id="">---
+-----Attribute----------------
+---multiple----<input type="file" name="" id="" multiple-->
+
+<!--Email---------------
+-------input:Email--------<input type="email" name="" id="">--->
+
+<!-------Date----
+------input:Date--------------<input type="date" name="" id=""> ------>
+
+<!--password-----------
+    input:password------------<input type="password" name="" id="">-->
+
+<!--Search bar---------
+     input:search-----------<input type="search" name="" id="">-
+      datalist----------<input type="search" name="" id="" list="mysearch">
+                          <datalist id="mysearch">----<datalist> 
+      --                   <option value=" SRK"></option>---->
+
+<!--reset form----------
+      -------input:reset----------<input type="reset" value="Reset form"---->
+
+<!--RadioButton--------------
+        input:radio-------<input type="radio" name="gender" id=""--->   
+        
+<!--------checkbox -----
+         input:checkbox -------<input type="checkbox" name="" id=""---->
+
+<!---Droupdown(select tag)-----------------
+        <label for=" ">Dropdown</label>
+           <select name="Bike" id="">
+           <option value="bmw">BMW</option>
+           </select>------>
+         
+<!------travelling input checking----
+         variable temp value store by using variable name then we will displayed value
+         --we need toupdate value in radio buttons and checkboxex--->
+
+<!----Form  Security---GET/POST Method
+ GET Method not secure
+ used security method POST in <form action  method="post"--->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AudioTag</title>
+</head>
+<body>
+    <h1>form💖</h1>
+    <form action=" " method="post">
+          
+
+           <label for="fname">FirstName</label>          <!------for=" "-and id or name =" "----we are writing same value like fname-connect with input-->
+           <input type="text" name="fname" id="fname" placeholder="FirstName" required>
+
+           <br>
+           <br>
+           
+           <label for="mname">MiddleName</label>
+           <input type="text" name="mname" id="mname" placeholder="MiddleName" required>  <!--placeholder & required-->
+           <br>
+            <br>
+           
+           <label for="lname">LastName</label>
+           <input type="text" name="lname" id="lname" placeholder="LastName"required>
+           <br>
+            <br>
+           
+           <label for="adresss">Adress</label>
+           <textarea name="aderss" id="adresss" maxlength="10"  minlength="2" ></textarea> <!---max&Min Length-->
+            <br>
+            <br>
+
+           <label for="moname">MobileNumber</label>
+           <input type="number" name="mobilenumber" id="moname"  placeholder="MobileNumber"required>
+           <br>
+           <br>
+
+           <label for="qual">Qualification</label>
+           <input type="text" name="qua" id="qual" placeholder="Qualification"required>
+           <br>
+            <br>
+
+           <label for="post">PostName</label>
+           <input type="text" name="postname" id="post" placeholder="PostName"required>
+           <br>
+           <br>
+
+           <label for="doc">Docs</label>
+           <input type="file" name="doc" id="doc" multiple>       <!-------fileupload--->
+            <br>
+            <br>
+
+
+           <label for="email">Email</label>
+           <input type="email" name="email" id="email" autocomplete="off" >         <!--Email send email format-->
+           <br>
+           <br>
+
+
+            <label for="da">Date</label>
+           <input type="date" name="dob" id="da">          <!---Date-->
+
+           <br>
+           <br>
+
+           <label for="pwd">Password</label>             <!--password-->
+           <input type="password" name="pass" id="pwd">
+           <br>
+           <br>
+
+           <label for="se">Search here</label>          <!---search bar-->
+           <input type="search" name="search" id="se">
+           <br>
+           <br>
+
+           <label for="sear">Search options</label>          <!---searchbar with datalist-->
+           <input type="search" name="searchoption" id="sear" list="mysearch">
+           <datalist id="mysearch"> 
+            <option value=" SRK"></option>
+            <option value="SSR"></option>
+            <option value="SLM "></option>
+           </datalist>
+           <br>
+           <br>
+
+          
+           <!-------radio button all button select--
+
+           <label for="">Gender</label>
+
+           <input type="radio" name="" id="">
+           <label for="">male</label>
+           <input type="radio" name="" id="">,---select all radio button--
+           <label for="">female</label>
+           <input type="radio" name="" id="">
+           <label for="">others</label>
+           <br>
+           <br>---->
+
+           <!-------radio button multiple option single selection--->
+
+           <label for=" ">Gender</label>
+
+           <input type="radio" name="gender" id=" " value="male">
+           <label for=" ">male</label>
+           <input type="radio" name="gender" id=" " value="female"> <!---select all radio button-->
+           <label for=" ">female</label>
+           <input type="radio" name="gender" id=" " value="others"><!--need grouping for single selection-->
+           <label for=" ">others</label>
+           <br>
+           <br>
+
+           <!---------dropdown--------------->
+
+           <label for=" ">Dropdown</label>
+           <select name="Bike" id="">
+           <option value="bmw">BMW</option>
+           <option value="hero">hero</option>
+           <option value="unicon">unicorn</option>
+           </select>
+           <br>
+           <br>
+
+           <!--------checkbox-----multiple option multipleselection----------------------->
+
+           <label for=" ">Checkbox</label>
+           <input type="checkbox" name="check" id=" " value="HTML" checked>
+           <label for=" ">HTML</label>
+           <input type="checkbox" name="check" id=" " value="CSS">  <!--Don't need grouping for single selection-not working--->
+           <label for=" ">CSS</label>
+           <input type="checkbox" name="check" id=" " value="JS">
+           <label for=" ">JS</label>
+            <br>
+            <br>
+
+        <input type="reset" value="Reset form">              <!--reset form-->
+
+           <br>
+           <br>
+
+           <input type="submit" value="Submit">
+           
+    </form>
+</body>
+</html>
