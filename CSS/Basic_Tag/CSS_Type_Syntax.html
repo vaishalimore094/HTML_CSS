@@ -1,0 +1,60 @@
+
+<!------syntax-------------------------
+
+selector{property:value;
+         property:value;}----we can pass multiple property then use semicolon(;)
+
+         h1{color:"yellow"}
+
+
+ ----------------css Types------------------------------
+
+  ---internal css----we can write inhead tag
+                    <style>
+                        h1{
+                             color: green;
+                           }
+
+                    </style>
+-----external css----need external file and import it.in head tag we need to import
+                 (link:css-------<link rel="stylesheet" href="style.css">)
+ ---inline css------we can use directly to upper of whatever we use-
+                     <p style="color:red;">Lorem ipsum dolor sit amet consectetur,.</p>-->
+
+  <!-----------priority------------
+      path---inline css,internal css,external css-->  
+      
+      <!-----mostly used external css- --
+      ----------inline not used code ----
+                ------css freamwork used then used inline type--->
+
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!--------------------------internal css---------->
+    <style>
+      h1{
+          color: green;
+      }
+      
+      p{
+           color:yellow;
+      }
+
+    </style>
+   <!------------external css--------------------------> 
+
+    <link rel="stylesheet" href="./externalcssfile.css">
+</head>
+<body>
+    <h1>hello❤</h1>
+     <h2>good morning</h2>
+
+     <p style="color:red;">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dicta, repellat.</p>
+</body>
+</html>

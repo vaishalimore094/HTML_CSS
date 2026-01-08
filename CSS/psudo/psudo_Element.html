@@ -1,0 +1,61 @@
+<!-------psudoelement--------------->
+
+<!----syntax-----------------------------------
+  -----selector::ppsudoElements(property:values)--
+        <style>
+        p::first-line{
+            color: brown;
+            
+        }
+        p::first-letter{
+            color: blue;
+            font-size: 30px;
+        }-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p::first-line{
+            color: brown;
+            
+        }
+        p::first-letter{
+            color: blue;
+            font-size: 30px;
+            font-family: cursive;
+        }
+        p::selection{
+            background-color: black;
+            color: antiquewhite;
+        }
+        input[type="text"]::placeholder{
+            color: blueviolet;
+
+        }
+        h1::before{
+          content:"❤";
+        }
+
+        h1::after{
+          content:"😍";
+        }
+        label::after{
+            content: "*";
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nulla neque sunt officiis similique! Commodi modi omnis enim officia, alias amet, facilis earum sequi, eius maxime accusamus harum. Quae, unde hic!
+    
+    </p>
+    <label for="">firstname</label>
+    <input type="text" name="fname" id="" placeholder="firstname">
+    <h1>vaishali</h1>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Styled Table</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      display: flex;
+      justify-content: center;
+      padding-top: 50px;
+    }
+
+    table {
+      width: 60%;
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    thead {
+      background-color: #000;
+      color: #fff;
+    }
+
+    thead th {
+      padding: 12px;
+      text-transform: uppercase;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+    }
+
+    tbody tr:nth-child(odd) {
+      background-color: #f2f2f2;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #ffffff;
+    }
+
+    tbody td {
+      padding: 12px;
+    }
+
+    .desc-label {
+      font-size: 11px;
+      color: #ccc;
+      margin-left: 5px;
+      font-weight: normal;
+    }
+
+    th:last-child,
+    td:last-child {
+      color: rgb(15, 14, 15); /* Slight red color for 'TOTAL' column */
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <thead>
+      <tr>
+        <th>NAME <span class="desc-label">(DESC)</span></th>
+        <th>WINS</th>
+        <th>DRAWS</th>
+        <th>LOSSES</th>
+        <th>TOTAL</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Dick</td>
+        <td>1</td>
+        <td>1</td>
+        <td>2</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>Harry</td>
+        <td>0</td>
+        <td>2</td>
+        <td>2</td>
+        <td>2</td>
+      </tr>
+      <tr>
+        <td>Tom</td>
+        <td>2</td>
+        <td>0</td>
+        <td>1</td>
+        <td>5</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>

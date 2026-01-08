@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 60px;
+  background: #000;
+}
+
+.logo img {
+  height: 40px;
+}
+
+.nav-links a {
+  margin: 0 15px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 400;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00ffe1;
+}
+
+.contact-btn {
+  padding: 10px 20px;
+  background-color: #00ffe1;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 3px;
+  transition: background 0.3s;
+}
+
+.contact-btn:hover {
+  background-color: #00cbb5;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  flex-wrap: wrap;
+}
+
+.hero-img img {
+  width: 300px;
+  border-radius: 5px;
+  margin-right: 40px;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h4 {
+  color: #00ffe1;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  color: #00ffe1;
+}
+
+.hero-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+.btn-outline {
+  padding: 12px 25px;
+  border: 2px solid #00ffe1;
+  color: #00ffe1;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 3px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn-outline:hover {
+  background-color: #00ffe1;
+  color: #000;
+}

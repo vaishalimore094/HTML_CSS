@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Restaurant Card</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+    }
+
+    .card {
+      width: 360px;
+      background-color: #fff;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    .image-container {
+      position: relative;
+    }
+
+    .image-container img {
+      width: 100%;
+      display: block;
+      border-bottom: 1px solid #eee;
+    }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(0, 0, 0, 0.3);
+      color: white;
+      font-size: 12px;
+      padding: 3px 8px;
+      border-radius: 5px;
+    }
+
+    .discount {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background-color: #2c6ef2;
+      color: #fff;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 5px;
+    }
+
+    .time {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background-color: #f2f2f2;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: bold;
+      border-radius: 8px;
+    }
+
+    .content {
+      padding: 16px;
+    }
+
+    .restaurant-name {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .cuisine {
+      font-size: 14px;
+      color: #757575;
+      margin-bottom: 14px;
+    }
+
+    .safety {
+      display: flex;
+      align-items: center;
+      border-top: 1px solid #eee;
+      padding-top: 12px;
+    }
+
+    .safety img {
+      width: 50px;
+      margin-right: 10px;
+    }
+
+    .safety-text {
+      font-size: 13px;
+      color: #444;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="image-container">
+    <img src="/Assignment/medialogo_images/restaurant image.JPG" alt="Food Dishes" />
+    <div class="badge">Promoted</div>
+    <div class="discount">50% OFF up to 100</div>
+    <div class="time">38 min</div>
+  </div>
+  <div class="content">
+    <div class="restaurant-name">Center Point Restaurant</div>
+    <div class="cuisine">North Indian, Chinese</div>
+    <div class="safety">
+      <img src="./medialogo_images/restaurant2 image.JPG" alt="Max Safety Badge">
+      <div class="safety-text">
+        Follows all Max Safety measures to ensure<br>your food is safe
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

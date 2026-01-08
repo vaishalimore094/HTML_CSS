@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hiring Process UI</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #d4efff;
+    }
+
+    .section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 80px 60px;
+      min-height: 100vh;
+      flex-wrap: wrap;
+    }
+
+    .text-area {
+      max-width: 40%;
+    }
+
+    .text-area h2 {
+      font-size: 36px;
+      color: #000;
+      margin-bottom: 10px;
+    }
+
+    .text-area h1 {
+      font-size: 60px;
+      color: #1d73c8;
+      line-height: 1.2;
+    }
+
+    .image-area {
+      max-width: 50%;
+    }
+
+    .image-area img {
+      width: 100%;
+      max-width: 550px;
+    }
+
+    @media (max-width: 992px) {
+      .section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .text-area, .image-area {
+        max-width: 100%;
+      }
+
+      .text-area h1 {
+        font-size: 48px;
+      }
+
+      .text-area h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="section">
+    <div class="text-area">
+      <h2>Ways to Streamline Your</h2>
+      <h1>Hiring<br>Process</h1>
+    </div>
+    <div class="image-area">
+      <img src="./HIring_UI_Image.JPG" alt="Hiring Illustration">
+      
+    </div>
+  </div>
+
+</body>
+</html>

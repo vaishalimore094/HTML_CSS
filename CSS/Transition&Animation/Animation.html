@@ -1,0 +1,49 @@
+<!------Animation---------------
+  it works directly no need to for hour action---
+  without javascript we can element smoothly run ---
+  get timing function like delay-->
+
+  <!-------------keyframes,Duration----
+  button,--
+  ---default value of animation iteraton count is one-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      .box{
+        background-color: blue;
+        width: 200px;
+        height: 200px;
+        border-radius: 100px;
+        margin:20px;
+        text-align: center;
+        padding: 30px;
+        box-sizing: border-box;
+        font-weight: bold;
+        animation-name: changecolor;
+        animation-duration: 3s;
+        animation-iteration-count:infinite;
+          }
+ @keyframes changecolor{
+  from{
+       background-color: brown; 
+       color: aliceblue;
+       box-shadow:0 0 20px 10px rgb(138, 21, 21) ;
+
+     }
+  to{
+            background-color: chartreuse;
+            color: deeppink;
+  }
+ }
+    </style>
+</head>
+<body>
+  <div class="box">BOX1</div>  
+</body>
+</html>

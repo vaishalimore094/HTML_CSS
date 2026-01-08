@@ -1,0 +1,58 @@
+<!-------------Media Queries-----It is used for layout of webpages like mobole laptop etc
+ --------responsive devices ------->
+<!---Syntax--------------------
+@media(condition){
+
+}-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediaQueries</title>
+    <style>
+        p{
+            color:white;
+            background-color: chartreuse;
+        }
+        @media(max-width:700px){
+            p{
+                background-color: darkmagenta;
+            }
+            h1{
+                background-color: brown;
+                text-align:center;
+            }
+        }
+        @media(max-width:480px){
+         h1{
+            color: blue;
+         }
+        }
+        @media(min-width:481px) and (max-width:768px) {
+            h1{
+            color:pink;
+         }
+            
+        }
+         @media(min-width:769px) and (max-width:1279px) {
+            h1{
+            color: greenyellow;
+         }
+        }
+         @media(min-width:1280px) {
+            h1{
+            color: rgb(255, 102, 0);
+            font-size: 50px;
+         }
+        }
+    </style>
+
+</head>
+<body>
+    <p>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore, quo delectus obcaecati vel unde debitis praesentium fugit magni iste ipsum fugiat voluptates beatae id possimus quam sint et ducimus minima!
+    </p>
+    <h1>Vaishali More💕</h1>
+</body>
+</html>

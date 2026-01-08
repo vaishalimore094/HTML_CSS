@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zomato + Travel UI</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+
+    /* Zomato Hero Section */
+    .hero {
+      background-image: url('./medialogo_images/restaurant\ image.JPG'); /* replace with real zomato banner image */
+      background-size: cover;
+      background-position: center;
+      padding: 80px 20px;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .search-bar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      max-width: 600px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .location-select {
+      background: #fce5e8;
+      border: none;
+      padding: 12px 16px;
+      font-size: 14px;
+      color: #e03546;
+    }
+
+    .search-bar input {
+      border: none;
+      padding: 12px;
+      font-size: 14px;
+      flex: 1;
+      outline: none;
+    }
+
+    /* Travel Explore Card */
+    .explore-card {
+      background-image: url('./medialogo_images/UI_twosectiontask.JPG'); /* Replace with beach image */
+      background-size: cover;
+      background-position: center;
+      margin: 50px auto;
+      border-radius: 16px;
+      max-width: 700px;
+      padding: 80px 30px;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+
+    .explore-card h2 {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .explore-card p {
+      font-size: 16px;
+      max-width: 600px;
+      margin: 0 auto 20px;
+    }
+
+    .explore-card button {
+      background-color: white;
+      color: #333;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .explore-card button:hover {
+      background-color: #eee;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Zomato-style Section -->
+  <section class="hero">
+    <h1>zomato</h1>
+    <p>Discover the best food & drinks in Lucknow</p>
+    <div class="search-bar">
+      <select class="location-select">
+        <option>Lucknow</option>
+        <option>Delhi</option>
+        <option>Mumbai</option>
+      </select>
+      <input type="text" placeholder="Search for restaurant, cuisine or a dish">
+    </div>
+  </section>
+
+  <!-- Explore Bali Card -->
+  <section class="explore-card">
+    <h2>Explore the diversities in Bali</h2>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor modi quisquam saepe vita Lorem ipsum dolor sit. 
+      Incidunt nemo aliquid quo tempora.
+    </p>
+    <button>Explore Now</button>
+  </section>
+
+</body>
+</html>

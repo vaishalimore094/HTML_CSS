@@ -1,0 +1,39 @@
+<!--------transform------------move /rotate element-----
+---------- <style>
+        .box{
+            background-color: blue;
+            width: 200px;
+            height: 200px;
+            transform: translate(200px 200px);(x dir,y dir)
+            transform: scale(2,1.5);-----
+        }
+            ---ease- ----slow start then fast end slowely
+               linear--same speed from start to end
+               ease-in--slow start
+               ease-out--slow end
+               ease-in-out--slow start and end
+    </style>---->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            background-color: blue;
+            width: 200px;
+            height: 200px;
+            /*transform: translate(200px 200px);*/
+           /* transform: translateX(20px);*/
+           /* transform:rotate(45deg);*/
+            /*  transform: scale(2,1.5);*/
+            transform:skew(50deg);
+           
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login Form</title>
+  <style>
+    body {
+      background-color: #f3f3f3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: 'Arial', sans-serif;
+    }
+
+    .login-card {
+      width: 320px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .login-header {
+      background: linear-gradient(to right, #4b3df2, #d84fd6);
+      padding: 20px;
+      color: #fff;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .login-body {
+      padding: 25px 20px;
+    }
+
+    .login-body input[type="email"],
+    .login-body input[type="password"] {
+      width: 100%;
+      padding: 12px 15px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .options {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 10px 0 20px;
+      font-size: 13px;
+    }
+
+    .options label {
+      display: flex;
+      align-items: center;
+    }
+
+    .options input[type="checkbox"] {
+      margin-right: 6px;
+    }
+
+    .options a {
+      text-decoration: none;
+      color: #7b4ff2;
+      font-weight: 500;
+    }
+
+    .login-btn {
+      width: 100%;
+      background: linear-gradient(to right, #4b3df2, #d84fd6);
+      color: #fff;
+      border: none;
+      padding: 12px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .login-btn:hover {
+      opacity: 0.9;
+    }
+
+    .footer-text {
+      font-size: 14px;
+      margin: 15px 0 20px;
+    }
+
+    .footer-text a {
+      text-decoration: none;
+      color: #7b4ff2;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-card">
+    <div class="login-header">
+      Login Form
+    </div>
+    <div class="login-body">
+      <form>
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Password" required>
+        <div class="options">
+          <label><input type="checkbox"> Remember me</label>
+          <a href="#">Forgot password?</a>
+        </div>
+        <button class="login-btn" type="submit">Login</button>
+      </form>
+      <div class="footer-text">
+        Not a member? <a href="#">Signup now</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

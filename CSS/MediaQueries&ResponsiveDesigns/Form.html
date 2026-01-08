@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        body{
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+
+        }
+        .form-container{
+            background-color: #fff;
+            padding: 35px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.527);
+            width: 350px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+
+        }
+        .form-container h1{
+            text-align: center;
+            color: green;
+        }
+        .form-group{
+            display: flex;
+            flex-direction: column;
+        }
+        label{
+            margin: 6px;
+            font-weight: bold;
+        }
+        input{
+            padding: 10px;
+            border: 1px solid gray;
+            border-radius: 18px;
+            font-size: 16px;
+            outline-color: green;
+        }
+        button{
+            padding: 12px;
+            background-color: rgb(15, 228, 15);
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.5s ease;
+        }
+        button:hover{
+            background-color: blueviolet;
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h1>Form</h1>
+        <div class="from-group">
+            <label for="">Name</label>
+            <input type="text" name="" id="" placeholder="Enter your Name...">
+        </div>
+         <div class="from-group">
+            <label for="">Email</label>
+            <input type="email" name="" id="" placeholder="Enter your Email here...">
+        </div>
+         <div class="from-group">
+            <label for="">Password</label>
+            <input type="text" name="" id="" placeholder="Enter your Password...">
+        </div>
+        <button type="submit">Submit</button>
+    </div>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!------display properties-----by default display property comes------->
+ <!--by using display we are change behaviour of page-->
+
+<!------block level element occupy complte width /line--apply width and height--
+       example--heading tag,paragraph tag,div tag,header footer,form etc--
+       <style>
+        .box{
+            background-color: brown;
+            color: aqua;
+        }
+    </style>
+ -----------block to inline-------------------------------------------
+            <style>
+        .box{
+            background-color: brown;
+            color: aqua;
+            display: inline;
+        }
+    </style>---
+
+  ---- --inline level elment occupy only content--can,t apply width and height--
+        example--span tag,Anchor tag,img tag----
+        span{
+            background-color: blue;
+            color: blanchedalmond;
+        }-
+ -------inline to block-------------------------
+     
+             span{
+            background-color: blue;
+            color: blanchedalmond;
+            display: block;
+        }------------------
+------image is inline block--------------
+         img{
+           width: 400px;
+        }---
+ ------ Anchor is inline element  ------
+              a{
+            background-color: brown;
+            color: antiquewhite;
+            width: 200px;
+        }   -
+-----------display none
+                 .box1{
+            background-color: darkgreen;
+            color: beige;
+            width: 300px;
+            display: none;
+}------->
+        
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            background-color: brown;
+            color: aqua;
+            display: inline;
+            width: 200px;
+        }
+        .box1{
+            background-color: darkgreen;
+            color: beige;
+            width: 300px;
+            display: none;
+        }
+        span{
+            background-color: blue;
+            color: blanchedalmond;
+            display: block;
+            width: 500px;
+        }
+        img{
+           width: 400px;
+        }
+        a{
+            background-color: brown;
+            color: antiquewhite;
+            width: 200px;
+            display: inline-block;
+            width: 200px;
+            height:200px ;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odit, sint!
+    </div>
+    
+    <span>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio quia, a reiciendis fugiat numquam cumque vero culpa architecto porro maiores!
+    </span>
+
+    <img src="./Screenshot (16).png" alt="">
+
+    <a href="">amazon</a>
+
+    <div class="box1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia a rem ad laudantium sunt vel repudiandae debitis pariatur numquam tenetur.
+    </div>
+</body>
+</html>
